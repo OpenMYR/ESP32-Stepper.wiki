@@ -35,14 +35,14 @@ This datasheet describes basic functionality with the AllegroTM A5984 driver. Fu
 | ESP pin | Board |
 |--------|-----|
 | 3V3 | ESP 3.3V Supply |
-| EN | |
-| GPIO 0 | |
+| EN | NA |
+| GPIO 0 | NA |
 | GPIO 2 | Micro Stepping 3 |
 | GPIO 5 | J5 Pin 11 |
 | GPIO 12 | Micro Stepping 1 |
 | GPIO 13 | Motor Direction |
 | GPIO 14 | Micro Stepping 2 |
-| GPIO 15| |
+| GPIO 15| NA |
 | GPIO 16 |Motor Step |
 | GPIO 17 |LED Indicators |
 | GPIO 18 |J5 Pin 5 |
