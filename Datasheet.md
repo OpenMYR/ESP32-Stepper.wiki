@@ -1,4 +1,4 @@
-# ESP32 Hobby Servo Driver  
+# ESP32 Stepper Driver  
 
 ## FEATURES  
 - AllegroTM A5984 Microstepping Driver
